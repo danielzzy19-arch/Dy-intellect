@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Physics Hub</title>
+
+    <link rel="stylesheet" href="physics.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="biology.html">Biology</a>
+    <a href="chemistry.html">Chemistry</a>
+    <a href="maths.html">Maths</a>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <h1>⚡ Advanced Physics Hub</h1>
+    <p>Learn Physics with Videos, PDFs & Interactive Tools</p>
+</header>
+
+<!-- MAIN CONTAINER -->
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside>
+        <h2>Topics</h2>
+        <ul>
+            <li onclick="loadTopic('mechanics')">Mechanics</li>
+            <li onclick="loadTopic('waves')">Waves</li>
+            <li onclick="loadTopic('electricity')">Electricity</li>
+            <li onclick="loadTopic('modern')">Modern Physics</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- VIDEO -->
+        <section class="box">
+            <h2>🎥 Video Lesson</h2>
+
+            <iframe width="100%" height="300"
+                src="https://www.youtube.com/embed/DK5Z709J2eo"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- PDF -->
+        <section class="box">
+            <h2>📄 Physics PDF Notes</h2>
+            <p>Download or view your study materials below:</p>
+
+            <a href="physics-notes.pdf" target="_blank" class="btn">View PDF</a>
+            <a href="physics-notes.pdf" download class="btn">Download PDF</a>
+        </section>
+
+        <!-- CALCULATOR -->
+        <section class="box">
+            <h2>⚡ Force Calculator (F = m × a)</h2>
+
+            <input type="number" id="mass" placeholder="Mass (kg)">
+            <input type="number" id="acceleration" placeholder="Acceleration (m/s²)">
+
+            <button onclick="calculateForce()">Calculate</button>
+
+            <h3 id="result">Result: ---</h3>
+        </section>
+
+        <!-- QUIZ -->
+        <section class="box">
+            <h2>🎯 Quick Quiz</h2>
+            <p>What is the SI unit of Force?</p>
+
+            <button onclick="alert('Correct Answer: Newton (N)')">Newton</button>
+            <button onclick="alert('Wrong Answer')">Joule</button>
+            <button onclick="alert('Wrong Answer')">Watt</button>
+        </section>
+
+    </main>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 DY Intellect Physics Hub</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script src="physics.js"></script>
+
+</body>
+</html>
